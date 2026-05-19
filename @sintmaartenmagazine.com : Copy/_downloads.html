@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <title> Downloads </title>
+    </head>
+    <body>
+        <h1> Downloads </h1>
+        <ul>
+            <li><a id="https://sintmaartenmagazine.com/" href="/"> Sint Maarten Magazine </a></li>
+        </ul>
+    
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    function getCookie(name) {
+        let value = "; " + document.cookie;
+        let parts = value.split("; " + name + "=");
+        if (parts.length == 2) return parts.pop().split(";").shift();
+    }
+
+    let userName = getCookie("user_name");
+    if (userName) {
+        let userInfoBlocks = document.querySelectorAll("#_desktop_user_info, #_mobile_user_info");
+        userInfoBlocks.forEach(block => {
+            block.innerHTML = `
+                <div class="user-info">
+                    <a href="/my-account" class="user-name" style="color: #333; font-weight: 600;">
+                        <i class="material-icons">&#xE7FF;</i> ${userName}
+                    </a>
+                    <a href="/auth.php?mylogout=1" class="logout-link" rel="nofollow" style="margin-left: 15px; color: #ff4d4d;">
+                        <i class="material-icons">&#xE879;</i> Sign out
+                    </a>
+                </div>
+            `;
+        });
+    }
+});
+</script>
+
+
+</body>
+</html>

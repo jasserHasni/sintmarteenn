@@ -1,0 +1,1423 @@
+<!-- begin customer/registration.tpl -->
+<!doctype html>
+<html lang="en">
+
+    <head>
+        
+            
+  <meta charset="utf-8">
+
+
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+
+
+
+  <title>Login</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+    
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+
+  <link rel="icon" type="image/vnd.microsoft.icon" href="img/favicon-1586424774.ico">
+  <link rel="shortcut icon" type="image/x-icon" href="img/favicon-1586424774.ico">
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700" rel="stylesheet">
+
+
+
+    <link rel="stylesheet" href="themes/bizkick/assets/css/theme.css" type="text/css" media="all">
+  <link rel="stylesheet" href="themes/bizkick/assets/css/font-awesome.min.css" type="text/css" media="all">
+  <link rel="stylesheet" href="themes/bizkick/assets/css/owl.carousel.css" type="text/css" media="all">
+  <link rel="stylesheet" href="themes/bizkick/assets/css/owl.theme.css" type="text/css" media="all">
+  <link rel="stylesheet" href="themes/bizkick/assets/css/owl.transitions.css" type="text/css" media="all">
+  <link rel="stylesheet" href="https://sintmaartenmagazine.com/modules/ht_staticblocks/views/css/ht_staticblocks.css" type="text/css" media="all">
+  <link rel="stylesheet" href="https://sintmaartenmagazine.com/js/jquery/ui/themes/base/minified/jquery-ui.min.css" type="text/css" media="all">
+  <link rel="stylesheet" href="https://sintmaartenmagazine.com/js/jquery/ui/themes/base/minified/jquery.ui.theme.min.css" type="text/css" media="all">
+  <link rel="stylesheet" href="https://sintmaartenmagazine.com/modules/ps_imageslider/css/homeslider.css" type="text/css" media="all">
+  <link rel="stylesheet" href="themes/bizkick/assets/css/custom.css" type="text/css" media="all">
+
+
+
+
+  
+
+  <script type="text/javascript">
+        var prestashop = {"cart":{"products":[],"totals":{"total":{"type":"total","label":"Total","amount":0,"value":"\u20ac0.00"},"total_including_tax":{"type":"total","label":"Total (tax incl.)","amount":0,"value":"\u20ac0.00"},"total_excluding_tax":{"type":"total","label":"Total (tax excl.)","amount":0,"value":"\u20ac0.00"}},"subtotals":{"products":{"type":"products","label":"Subtotal","amount":0,"value":"\u20ac0.00"},"discounts":null,"shipping":{"type":"shipping","label":"Shipping","amount":0,"value":"Free"},"tax":null},"products_count":0,"summary_string":"0 items","vouchers":{"allowed":0,"added":[]},"discounts":[],"minimalPurchase":0,"minimalPurchaseRequired":""},"currency":{"name":"Euro","iso_code":"EUR","iso_code_num":"978","sign":"\u20ac"},"customer":{"lastname":null,"firstname":null,"email":null,"birthday":null,"newsletter":null,"newsletter_date_add":null,"optin":null,"website":null,"company":null,"siret":null,"ape":null,"is_logged":false,"gender":{"type":null,"name":null},"addresses":[]},"language":{"name":"English (English)","iso_code":"en","locale":"en-US","language_code":"en-us","is_rtl":"0","date_format_lite":"m\/d\/Y","date_format_full":"m\/d\/Y H:i:s","id":2},"page":{"title":"","canonical":null,"meta":{"title":"Login","description":"","keywords":"","robots":"index"},"page_name":"authentication","body_classes":{"lang-en":true,"lang-rtl":false,"country-MF":true,"currency-EUR":true,"layout-full-width":true,"page-authentication":true,"tax-display-enabled":true,"page-customer-account":true},"admin_notifications":[]},"shop":{"name":"Sint Maarten Magazine","logo":"\/img\/sint-maarten-magazine-logo-1570022292.jpg","stores_icon":"\/img\/logo_stores.png","favicon":"\/img\/favicon.ico"},"urls":{"base_url":"https:\/\/sintmaartenmagazine.com\/","current_url":"https:\/\/sintmaartenmagazine.com\/login?create_account=1","shop_domain_url":"https:\/\/sintmaartenmagazine.com","img_ps_url":"https:\/\/sintmaartenmagazine.com\/img\/","img_cat_url":"https:\/\/sintmaartenmagazine.com\/img\/c\/","img_lang_url":"https:\/\/sintmaartenmagazine.com\/img\/l\/","img_prod_url":"https:\/\/sintmaartenmagazine.com\/img\/p\/","img_manu_url":"https:\/\/sintmaartenmagazine.com\/img\/m\/","img_sup_url":"https:\/\/sintmaartenmagazine.com\/img\/su\/","img_ship_url":"https:\/\/sintmaartenmagazine.com\/img\/s\/","img_store_url":"https:\/\/sintmaartenmagazine.com\/img\/st\/","img_col_url":"https:\/\/sintmaartenmagazine.com\/img\/co\/","img_url":"https:\/\/sintmaartenmagazine.com\/themes\/bizkick\/assets\/img\/","css_url":"https:\/\/sintmaartenmagazine.com\/themes\/bizkick\/assets\/css\/","js_url":"https:\/\/sintmaartenmagazine.com\/themes\/bizkick\/assets\/js\/","pic_url":"https:\/\/sintmaartenmagazine.com\/upload\/","pages":{"address":"https:\/\/sintmaartenmagazine.com\/address","addresses":"https:\/\/sintmaartenmagazine.com\/addresses","authentication":"https:\/\/sintmaartenmagazine.com\/login","cart":"https:\/\/sintmaartenmagazine.com\/cart","category":"https:\/\/sintmaartenmagazine.com\/index.php?controller=category","cms":"https:\/\/sintmaartenmagazine.com\/index.php?controller=cms","contact":"https:\/\/sintmaartenmagazine.com\/contact-us","discount":"https:\/\/sintmaartenmagazine.com\/discount","guest_tracking":"https:\/\/sintmaartenmagazine.com\/guest-tracking","history":"https:\/\/sintmaartenmagazine.com\/order-history","identity":"https:\/\/sintmaartenmagazine.com\/identity","index":"https:\/\/sintmaartenmagazine.com\/","my_account":"https:\/\/sintmaartenmagazine.com\/my-account","order_confirmation":"https:\/\/sintmaartenmagazine.com\/order-confirmation","order_detail":"https:\/\/sintmaartenmagazine.com\/index.php?controller=order-detail","order_follow":"https:\/\/sintmaartenmagazine.com\/order-follow","order":"https:\/\/sintmaartenmagazine.com\/order","order_return":"https:\/\/sintmaartenmagazine.com\/index.php?controller=order-return","order_slip":"https:\/\/sintmaartenmagazine.com\/credit-slip","pagenotfound":"https:\/\/sintmaartenmagazine.com\/page-not-found","password":"https:\/\/sintmaartenmagazine.com\/password-recovery","pdf_invoice":"https:\/\/sintmaartenmagazine.com\/index.php?controller=pdf-invoice","pdf_order_return":"https:\/\/sintmaartenmagazine.com\/index.php?controller=pdf-order-return","pdf_order_slip":"https:\/\/sintmaartenmagazine.com\/index.php?controller=pdf-order-slip","prices_drop":"https:\/\/sintmaartenmagazine.com\/prices-drop","product":"https:\/\/sintmaartenmagazine.com\/index.php?controller=product","search":"https:\/\/sintmaartenmagazine.com\/search","sitemap":"https:\/\/sintmaartenmagazine.com\/Sitemap","stores":"https:\/\/sintmaartenmagazine.com\/stores","supplier":"https:\/\/sintmaartenmagazine.com\/supplier","register":"https:\/\/sintmaartenmagazine.com\/login?create_account=1","order_login":"https:\/\/sintmaartenmagazine.com\/order?login=1"},"alternative_langs":{"en-us":"https:\/\/sintmaartenmagazine.com\/login?create_account=1"},"theme_assets":"\/themes\/bizkick\/assets\/","actions":{"logout":"https:\/\/sintmaartenmagazine.com\/?mylogout="},"no_picture_image":{"bySize":{"small_default":{"url":"https:\/\/sintmaartenmagazine.com\/img\/p\/en-default-small_default.jpg","width":98,"height":124},"cart_default":{"url":"https:\/\/sintmaartenmagazine.com\/img\/p\/en-default-cart_default.jpg","width":125,"height":159},"home_default":{"url":"https:\/\/sintmaartenmagazine.com\/img\/p\/en-default-home_default.jpg","width":350,"height":446},"medium_default":{"url":"https:\/\/sintmaartenmagazine.com\/img\/p\/en-default-medium_default.jpg","width":452,"height":575},"large_default":{"url":"https:\/\/sintmaartenmagazine.com\/img\/p\/en-default-large_default.jpg","width":513,"height":655}},"small":{"url":"https:\/\/sintmaartenmagazine.com\/img\/p\/en-default-small_default.jpg","width":98,"height":124},"medium":{"url":"https:\/\/sintmaartenmagazine.com\/img\/p\/en-default-home_default.jpg","width":350,"height":446},"large":{"url":"https:\/\/sintmaartenmagazine.com\/img\/p\/en-default-large_default.jpg","width":513,"height":655},"legend":""}},"configuration":{"display_taxes_label":true,"display_prices_tax_incl":true,"is_catalog":true,"show_prices":true,"opt_in":{"partner":true},"quantity_discount":{"type":"discount","label":"Discount"},"voucher_enabled":0,"return_enabled":0},"field_required":[],"breadcrumb":{"links":[{"title":"Home","url":"https:\/\/sintmaartenmagazine.com\/"}],"count":1},"link":{"protocol_link":"https:\/\/","protocol_content":"https:\/\/"},"time":1595400989,"static_token":"b98b03eb82f2ac6df4718e5d597759a4","token":"fbf42cd9629d698546060eb25d33a749"};
+      </script>
+
+
+
+  
+
+
+
+        
+    </head>
+
+    <body id="authentication" class="lang-en country-mf currency-eur layout-full-width page-authentication tax-display-enabled page-customer-account">
+
+        
+            
+        
+
+    <main>
+        
+                    
+
+        <header id="header">
+            
+                
+    <div class="header-banner">
+        
+    </div>
+
+
+
+    <nav class="header-nav">
+        <div class="container">
+            <div class="row">
+                <div class="hidden-sm-down">
+                    <div class="col-md-6 col-xs-12 payment-currency-block">
+                        
+                    </div>
+                    <div class="col-md-6 right-nav">
+                        
+<!-- begin module:ps_customersignin/ps_customersignin.tpl -->
+<!-- begin /var/www/sintmaartenmagazine/data/www/sintmaartenmagazine.com/themes/bizkick/modules/ps_customersignin/ps_customersignin.tpl --><div id="_desktop_user_info">
+  <div class="user-info">
+          <a
+        href="login-back=my-account"
+        title="Log in to your customer account"
+        rel="nofollow"
+      >
+        <i class="material-icons">&#xE7FF;</i>
+        <span class="hidden-sm-down">Sign in</span>
+      </a>
+      </div>
+</div>
+<!-- end /var/www/sintmaartenmagazine/data/www/sintmaartenmagazine.com/themes/bizkick/modules/ps_customersignin/ps_customersignin.tpl -->
+<!-- end module:ps_customersignin/ps_customersignin.tpl -->
+
+<!-- begin module:ps_contactinfo/nav.tpl -->
+<!-- begin /var/www/sintmaartenmagazine/data/www/sintmaartenmagazine.com/themes/bizkick/modules/ps_contactinfo/nav.tpl --><div id="_desktop_contact_link">
+  <div id="contact-link">
+                Call us: <span>+1 786 217 4306</span>
+      </div>
+</div>
+<!-- end /var/www/sintmaartenmagazine/data/www/sintmaartenmagazine.com/themes/bizkick/modules/ps_contactinfo/nav.tpl -->
+<!-- end module:ps_contactinfo/nav.tpl -->
+
+                    </div>
+                </div>
+                <div class="hidden-md-up text-sm-center mobile">
+                    <div class="float-xs-left" id="menu-icon">
+                        <i class="material-icons d-inline">&#xE5D2;</i>
+                    </div>
+                    <div class="float-xs-right" id="_mobile_cart"></div>
+                    <div class="float-xs-right" id="_mobile_user_info"></div>
+                    <div class="top-logo" id="_mobile_logo"></div>
+                    <div class="clearfix"></div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+
+    <div class="header-top">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4  hidden-sm-down" id="_desktop_logo">
+                    <a href="/">
+                        <img class="logo img-responsive" src="img/sint-maarten-magazine-logo-1570022292.jpg" alt="Sint Maarten Magazine">
+                    </a>
+                </div>
+                <div class="col-md-8 col-sm-12 position-static">
+                    
+<!-- begin module:ps_searchbar/ps_searchbar.tpl -->
+<!-- begin /var/www/sintmaartenmagazine/data/www/sintmaartenmagazine.com/themes/bizkick/modules/ps_searchbar/ps_searchbar.tpl --><!-- Block search module TOP -->
+<div id="search_widget" class="col-lg-6 col-md-5 col-sm-12 search-widget" data-search-controller-url="//sintmaartenmagazine.com/search">
+	<form method="get" action="//sintmaartenmagazine.com/search">
+		<input type="hidden" name="controller" value="search">
+		<input type="text" name="s" value="" placeholder="Search our catalog" aria-label="Search">
+		<button type="submit">
+			<i class="material-icons search">&#xE8B6;</i>
+      <span class="hidden-xl-down">Search</span>
+		</button>
+	</form>
+</div>
+<!-- /Block search module TOP -->
+<!-- end /var/www/sintmaartenmagazine/data/www/sintmaartenmagazine.com/themes/bizkick/modules/ps_searchbar/ps_searchbar.tpl -->
+<!-- end module:ps_searchbar/ps_searchbar.tpl -->
+
+                    <div class="clearfix"></div>
+                </div>
+            </div>
+            <div id="mobile_top_menu_wrapper" class="row hidden-md-up" style="display:none;">
+                <div class="js-top-menu mobile" id="_mobile_top_menu"></div>
+                <div class="js-top-menu-bottom">
+                    <div id="_mobile_currency_selector"></div>
+                    <div id="_mobile_language_selector"></div>
+                    <div id="_mobile_contact_link"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+<!-- begin module:ps_mainmenu/ps_mainmenu.tpl -->
+<!-- begin /var/www/sintmaartenmagazine/data/www/sintmaartenmagazine.com/themes/bizkick/modules/ps_mainmenu/ps_mainmenu.tpl -->
+<div class="top-navigation-menu">
+    <div class="menu navbar-block col-lg-8 col-md-7 js-top-menu position-static hidden-sm-down" id="_desktop_top_menu">
+        
+            <ul class="top-menu" id="top-menu" data-depth="0">
+                            <li class="classic-list link  level0" id="lnk-night-life">
+                                        <a
+                        class="dropdown-item"
+                        href="content/10-night-life" data-depth="0"
+                                                >
+                                                NIGHT LIFE
+                    </a>
+                                    </li>
+                            <li class="classic-list link  level0" id="lnk-resorts">
+                                        <a
+                        class="dropdown-item"
+                        href="content/9-resorts" data-depth="0"
+                                                >
+                                                RESORTS
+                    </a>
+                                    </li>
+                            <li class="classic-list link  level0" id="lnk-food-drinks">
+                                        <a
+                        class="dropdown-item"
+                        href="content/6-food-drinks" data-depth="0"
+                                                >
+                                                FOOD &amp; DRINKS
+                    </a>
+                                    </li>
+                            <li class="classic-list link  level0" id="lnk-estate-villas">
+                                        <a
+                        class="dropdown-item"
+                        href="content/8-estate-villas" data-depth="0"
+                                                >
+                                                ESTATE &amp; VILLAS
+                    </a>
+                                    </li>
+                            <li class="classic-list link  level0" id="lnk-art">
+                                        <a
+                        class="dropdown-item"
+                        href="content/12-art" data-depth="0"
+                                                >
+                                                Art
+                    </a>
+                                    </li>
+                            <li class="classic-list link  level0" id="lnk-health-beauty">
+                                        <a
+                        class="dropdown-item"
+                        href="content/7-health-beauty" data-depth="0"
+                                                >
+                                                Health &amp;  Beauty
+                    </a>
+                                    </li>
+                            <li class="classic-list link  level0" id="lnk-watches-jewelry-more">
+                                        <a
+                        class="dropdown-item"
+                        href="content/11-watches-jewelry-more" data-depth="0"
+                                                >
+                                                WATCHES, JEWELRY &amp; MORE..
+                    </a>
+                                    </li>
+                    </ul>
+    
+        <div class="clearfix"></div>
+    </div>
+</div><!-- end /var/www/sintmaartenmagazine/data/www/sintmaartenmagazine.com/themes/bizkick/modules/ps_mainmenu/ps_mainmenu.tpl -->
+<!-- end module:ps_mainmenu/ps_mainmenu.tpl -->
+
+            
+        </header>
+<!-- begin module:ps_imageslider/views/templates/hook/slider.tpl -->
+<!-- begin /var/www/sintmaartenmagazine/data/www/sintmaartenmagazine.com/themes/bizkick/modules/ps_imageslider/views/templates/hook/slider.tpl -->
+    <div class="image-slider-block">
+        <div id="carousel" data-ride="carousel" class="carousel slide" data-interval="4000" data-wrap="true" data-pause="hover">
+            <ul class="carousel-inner" role="listbox">
+                                    <li class="carousel-item active" role="option" aria-hidden="false">
+                        <a href="https://www.mulletbayresidences.com/" target="_blank">
+                            <figure>
+                                <img src="/img/cms/Mullet%20Bay%20Residences.png" alt="Mullet Bay Residences">
+                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://www.belmond.com/hotels/caribbean/st-martin/belmond-la-samanna/" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/b7057b9754887c6d4197041d78ea46772f7ea3f9_az3.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://www.sonesta.com/sx/maho-bay/sonesta-maho-beach-resort-casino-spa-st-maarten" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/789257f9599169f9babbd3d8e51a6d19311819ad_az.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://www.secretsresorts.com/en_us/resorts/st-martin/st-martin" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/9ae93a1bafbeb81fb000a7c0e2d7a22d19e6714b_az5.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="http://www.oysterbaybeachresort.com/" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/d8b28e68c808130d8c32e791f608fd1aaf917c9f_az2.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://www.belmond.com/hotels/caribbean/anguilla/belmond-cap-juluca/" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/1a55bad1a0d8182d668b2c4eb53eba1447818439_az4.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://carimo-sxm.tumblr.com" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/83b047c798c67aceffc2d646757b5f38f4d36726_7f07cf18785d5cc2f979bbec772ea353edca5bd6_f.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://www.diviresorts.com/divi-little-bay-beach-resort-st-maarten.htm" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/f9dbc1233d2166071640582d7ff9cc606a36c4ac_b7057b9754887c6d4197041d78ea46772f7ea3f9_az3.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://theatriumresort.com/" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/35e9b043208d8e9859b26c8cae082ae20c64c89e_b7057b9754887c6d4197041d78ea46772f7ea3f9_az3.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://queensaba.com" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/d70c818d887274315e648a4a705ead5b4cda2d09_z.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://en.la-plantation.com" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/442dd6b320977a59a26077e61b4361f8ed9eb0fa_a.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://orientbeachhotel.com" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/018229e55427c777db37d1468c93369e19f419f3_zze.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://www.grandcasebeachclub.com/" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/ef9f4f6e33afe849da717aeb74e7cc75fb1fae4c_b7057b9754887c6d4197041d78ea46772f7ea3f9_az3.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://www.hhbh.com/" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/9baf74e6c503d4ed4a26fdcc98b17774ec3e76f1_b7057b9754887c6d4197041d78ea46772f7ea3f9_az3.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://www.jewelrygoldfinger.com/" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/71fa78f1781ff0fdd31d5ef7f714dda784f0db53_5df2810aac16434426edecd28ccbee71db52bdb8_ss12.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                            </ul>
+            <div class="direction" aria-label="Carousel buttons">
+                <a class="left carousel-control" href="index#carousel" role="button" data-slide="prev">
+                    <span class="icon-prev hidden-xs" aria-hidden="true">
+                        <i class="material-icons">&#xE5CB;</i>
+                    </span>
+                    <span class="sr-only">Previous</span>
+                </a>
+                <a class="right carousel-control" href="index#carousel" role="button" data-slide="next">
+                    <span class="icon-next" aria-hidden="true">
+                        <i class="material-icons">&#xE5CC;</i>
+                    </span>
+                    <span class="sr-only">Next</span>
+                </a>
+            </div>
+        </div>
+    </div>
+<!-- end /var/www/sintmaartenmagazine/data/www/sintmaartenmagazine.com/themes/bizkick/modules/ps_imageslider/views/templates/hook/slider.tpl -->
+<!-- end module:ps_imageslider/views/templates/hook/slider.tpl -->
+
+
+        
+            
+<aside id="notifications">
+  <div class="container">
+    
+    
+    
+      </div>
+</aside>
+        
+        
+        <section id="wrapper">
+            
+            <div class="container">
+                
+                    <nav data-depth="1" class="breadcrumb hidden-sm-down">
+  <ol itemscope itemtype="http://schema.org/BreadcrumbList">
+          
+        <li itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+          <a itemprop="item" href="/">
+            <span itemprop="name">Home</span>
+          </a>
+          <meta itemprop="position" content="1">
+        </li>
+      
+      </ol>
+</nav>
+                
+                <div class="row">
+                    
+
+                    
+  <div id="content-wrapper">
+    
+    
+
+  <section id="main">
+
+    
+      
+        <header class="page-header">
+          <h1>
+  Create an account
+</h1>
+        </header>
+<!-- begin module:ps_imageslider/views/templates/hook/slider.tpl -->
+<!-- begin /var/www/sintmaartenmagazine/data/www/sintmaartenmagazine.com/themes/bizkick/modules/ps_imageslider/views/templates/hook/slider.tpl -->
+    <div class="image-slider-block">
+        <div id="carousel" data-ride="carousel" class="carousel slide" data-interval="4000" data-wrap="true" data-pause="hover">
+            <ul class="carousel-inner" role="listbox">
+                                    <li class="carousel-item active" role="option" aria-hidden="false">
+                        <a href="https://www.mulletbayresidences.com/" target="_blank">
+                            <figure>
+                                <img src="/img/cms/Mullet%20Bay%20Residences.png" alt="Mullet Bay Residences">
+                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://www.belmond.com/hotels/caribbean/st-martin/belmond-la-samanna/" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/b7057b9754887c6d4197041d78ea46772f7ea3f9_az3.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://www.sonesta.com/sx/maho-bay/sonesta-maho-beach-resort-casino-spa-st-maarten" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/789257f9599169f9babbd3d8e51a6d19311819ad_az.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://www.secretsresorts.com/en_us/resorts/st-martin/st-martin" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/9ae93a1bafbeb81fb000a7c0e2d7a22d19e6714b_az5.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="http://www.oysterbaybeachresort.com/" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/d8b28e68c808130d8c32e791f608fd1aaf917c9f_az2.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://www.belmond.com/hotels/caribbean/anguilla/belmond-cap-juluca/" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/1a55bad1a0d8182d668b2c4eb53eba1447818439_az4.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://carimo-sxm.tumblr.com" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/83b047c798c67aceffc2d646757b5f38f4d36726_7f07cf18785d5cc2f979bbec772ea353edca5bd6_f.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://www.diviresorts.com/divi-little-bay-beach-resort-st-maarten.htm" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/f9dbc1233d2166071640582d7ff9cc606a36c4ac_b7057b9754887c6d4197041d78ea46772f7ea3f9_az3.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://theatriumresort.com/" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/35e9b043208d8e9859b26c8cae082ae20c64c89e_b7057b9754887c6d4197041d78ea46772f7ea3f9_az3.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://queensaba.com" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/d70c818d887274315e648a4a705ead5b4cda2d09_z.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://en.la-plantation.com" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/442dd6b320977a59a26077e61b4361f8ed9eb0fa_a.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://orientbeachhotel.com" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/018229e55427c777db37d1468c93369e19f419f3_zze.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://www.grandcasebeachclub.com/" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/ef9f4f6e33afe849da717aeb74e7cc75fb1fae4c_b7057b9754887c6d4197041d78ea46772f7ea3f9_az3.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://www.hhbh.com/" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/9baf74e6c503d4ed4a26fdcc98b17774ec3e76f1_b7057b9754887c6d4197041d78ea46772f7ea3f9_az3.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                                    <li class="carousel-item " role="option" aria-hidden="true">
+                        <a href="https://www.jewelrygoldfinger.com/" target="_blank">
+                            <figure>
+                                <img src="https://sintmaartenmagazine.com/modules/ps_imageslider/images/71fa78f1781ff0fdd31d5ef7f714dda784f0db53_5df2810aac16434426edecd28ccbee71db52bdb8_ss12.jpg" alt="">
+                                                            </figure>
+                        </a>
+                    </li>
+                            </ul>
+            <div class="direction" aria-label="Carousel buttons">
+                <a class="left carousel-control" href="index#carousel" role="button" data-slide="prev">
+                    <span class="icon-prev hidden-xs" aria-hidden="true">
+                        <i class="material-icons">&#xE5CB;</i>
+                    </span>
+                    <span class="sr-only">Previous</span>
+                </a>
+                <a class="right carousel-control" href="index#carousel" role="button" data-slide="next">
+                    <span class="icon-next" aria-hidden="true">
+                        <i class="material-icons">&#xE5CC;</i>
+                    </span>
+                    <span class="sr-only">Next</span>
+                </a>
+            </div>
+        </div>
+    </div>
+<!-- end /var/www/sintmaartenmagazine/data/www/sintmaartenmagazine.com/themes/bizkick/modules/ps_imageslider/views/templates/hook/slider.tpl -->
+<!-- end module:ps_imageslider/views/templates/hook/slider.tpl -->
+
+      
+    
+
+    
+      <section id="content" class="page-content card card-block">
+        
+        
+    
+      
+      <section class="register-form">
+        <p>Already have an account? <a href="login">Log in instead!</a></p>
+        
+<!-- begin customer/_partials/customer-form.tpl -->
+
+  
+      
+
+<form action="/auth.php?create_account=1" id="customer-form" class="js-customer-form" method="post">
+  <section>
+    
+              
+          
+<!-- begin _partials/form-fields.tpl -->
+
+  
+    <input type="hidden" name="id_customer" value="">
+  
+
+
+<!-- end _partials/form-fields.tpl -->
+
+        
+              
+          
+<!-- begin _partials/form-fields.tpl -->
+
+  <div class="form-group row ">
+    <label class="col-md-3 form-control-label">
+              Social title
+          </label>
+    <div class="col-md-6 form-control-valign">
+
+      
+        
+                      <label class="radio-inline">
+              <span class="custom-radio">
+                <input
+                  name="id_gender"
+                  type="radio"
+                  value="1"
+                                                    >
+                <span></span>
+              </span>
+              Mr.
+            </label>
+                      <label class="radio-inline">
+              <span class="custom-radio">
+                <input
+                  name="id_gender"
+                  type="radio"
+                  value="2"
+                                                    >
+                <span></span>
+              </span>
+              Mrs.
+            </label>
+                  
+
+      
+      
+              
+
+    </div>
+
+    <div class="col-md-3 form-control-comment">
+      
+              
+    </div>
+  </div>
+
+
+<!-- end _partials/form-fields.tpl -->
+
+        
+              
+          
+<!-- begin _partials/form-fields.tpl -->
+
+  <div class="form-group row ">
+    <label class="col-md-3 form-control-label required">
+              First name
+          </label>
+    <div class="col-md-6">
+
+      
+        
+          <input
+            class="form-control"
+            name="firstname"
+            type="text"
+            value=""
+                                    required          >
+                  
+
+      
+      
+              
+
+    </div>
+
+    <div class="col-md-3 form-control-comment">
+      
+              
+    </div>
+  </div>
+
+
+<!-- end _partials/form-fields.tpl -->
+
+        
+              
+          
+<!-- begin _partials/form-fields.tpl -->
+
+  <div class="form-group row ">
+    <label class="col-md-3 form-control-label required">
+              Last name
+          </label>
+    <div class="col-md-6">
+
+      
+        
+          <input
+            class="form-control"
+            name="lastname"
+            type="text"
+            value=""
+                                    required          >
+                  
+
+      
+      
+              
+
+    </div>
+
+    <div class="col-md-3 form-control-comment">
+      
+              
+    </div>
+  </div>
+
+
+<!-- end _partials/form-fields.tpl -->
+
+        
+              
+          
+<!-- begin _partials/form-fields.tpl -->
+
+  <div class="form-group row ">
+    <label class="col-md-3 form-control-label required">
+              Email
+          </label>
+    <div class="col-md-6">
+
+      
+        
+          <input
+            class="form-control"
+            name="email"
+            type="email"
+            value=""
+                                    required          >
+                  
+
+      
+      
+              
+
+    </div>
+
+    <div class="col-md-3 form-control-comment">
+      
+              
+    </div>
+  </div>
+
+
+<!-- end _partials/form-fields.tpl -->
+
+        
+              
+          
+<!-- begin _partials/form-fields.tpl -->
+
+  <div class="form-group row ">
+    <label class="col-md-3 form-control-label required">
+              Password
+          </label>
+    <div class="col-md-6">
+
+      
+        
+          <div class="input-group js-parent-focus">
+            <input
+              class="form-control js-child-focus js-visible-password"
+              name="password"
+              type="password"
+              value=""
+              pattern=".{5,}"
+              required            >
+            <span class="input-group-btn">
+              <button
+                class="btn"
+                type="button"
+                data-action="show-password"
+                data-text-show="Show"
+                data-text-hide="Hide"
+              >
+                Show
+              </button>
+            </span>
+          </div>
+        
+
+      
+      
+              
+
+    </div>
+
+    <div class="col-md-3 form-control-comment">
+      
+              
+    </div>
+  </div>
+
+
+<!-- end _partials/form-fields.tpl -->
+
+        
+              
+          
+<!-- begin _partials/form-fields.tpl -->
+
+  <div class="form-group row ">
+    <label class="col-md-3 form-control-label">
+              Birthdate
+          </label>
+    <div class="col-md-6">
+
+      
+        
+          <input
+            class="form-control"
+            name="birthday"
+            type="text"
+            value=""
+            placeholder="MM/DD/YYYY"                                  >
+                      <span class="form-control-comment">
+              (E.g.: 05/31/1970)
+            </span>
+                  
+
+      
+      
+              
+
+    </div>
+
+    <div class="col-md-3 form-control-comment">
+      
+                 Optional
+              
+    </div>
+  </div>
+
+
+<!-- end _partials/form-fields.tpl -->
+
+        
+              
+          
+<!-- begin _partials/form-fields.tpl -->
+
+  <div class="form-group row ">
+    <label class="col-md-3 form-control-label">
+          </label>
+    <div class="col-md-6">
+
+      
+        
+          <span class="custom-checkbox">
+            <input name="optin" type="checkbox" value="1"  >
+            <span><i class="material-icons checkbox-checked">&#xE5CA;</i></span>
+            <label>Receive offers from our partners</label >
+          </span>
+        
+
+      
+      
+              
+
+    </div>
+
+    <div class="col-md-3 form-control-comment">
+      
+              
+    </div>
+  </div>
+
+
+<!-- end _partials/form-fields.tpl -->
+
+        
+              
+          
+<!-- begin _partials/form-fields.tpl -->
+
+  <div class="form-group row ">
+    <label class="col-md-3 form-control-label">
+          </label>
+    <div class="col-md-6">
+
+      
+        
+          <span class="custom-checkbox">
+            <input name="newsletter" type="checkbox" value="1"  >
+            <span><i class="material-icons checkbox-checked">&#xE5CA;</i></span>
+            <label>Sign up for our newsletter<br><em>You may unsubscribe at any moment. For that purpose, please find our contact info in the legal notice.</em></label >
+          </span>
+        
+
+      
+      
+              
+
+    </div>
+
+    <div class="col-md-3 form-control-comment">
+      
+              
+    </div>
+  </div>
+
+
+<!-- end _partials/form-fields.tpl -->
+
+        
+              
+          
+<!-- begin _partials/form-fields.tpl -->
+
+  <div class="form-group row ">
+    <label class="col-md-3 form-control-label required">
+          </label>
+    <div class="col-md-6">
+
+      
+        
+          <span class="custom-checkbox">
+            <input name="psgdpr" type="checkbox" value="1"  required>
+            <span><i class="material-icons checkbox-checked">&#xE5CA;</i></span>
+            <label>I agree to the terms and conditions and the privacy policy</label >
+          </span>
+        
+
+      
+      
+              
+
+    </div>
+
+    <div class="col-md-3 form-control-comment">
+      
+              
+    </div>
+  </div>
+
+
+<!-- end _partials/form-fields.tpl -->
+
+        
+            
+    
+  </section>
+
+  
+    <footer class="form-footer clearfix">
+      <input type="hidden" name="submitCreate" value="1">
+      
+        <button class="btn btn-primary form-control-submit float-xs-right" data-link-action="save-customer" type="submit">
+          Save
+        </button>
+      
+    </footer>
+  
+
+</form>
+
+
+<!-- end customer/_partials/customer-form.tpl -->
+
+      </section>
+    
+
+      </section>
+    
+
+    
+      <footer class="page-footer">
+        
+          <!-- Footer content -->
+        
+      </footer>
+    
+
+  </section>
+
+
+    
+  </div>
+
+
+
+                    
+                </div>
+            </div>
+            
+        </section>
+
+
+        
+
+        <footer id="footer">
+            
+                
+<div class="newsletter-section">
+    
+        
+<!-- begin module:ps_emailsubscription/views/templates/hook/ps_emailsubscription.tpl -->
+<!-- begin /var/www/sintmaartenmagazine/data/www/sintmaartenmagazine.com/themes/bizkick/modules/ps_emailsubscription/views/templates/hook/ps_emailsubscription.tpl -->
+<div class="block_newsletter col-lg-8 col-md-12 col-sm-12">
+    <div class="row">
+        <p id="block-newsletter-label" class="col-md-5 col-xs-12">Sign Up For Newsletter</p>
+        <div class="col-md-7 col-xs-12">
+            <form action="https://sintmaartenmagazine.com/#footer" method="post">
+                <div class="row">
+                    <div class="col-xs-12">
+                        <input
+                            class="btn btn-primary float-xs-right hidden-xs-down"
+                            name="submitNewsletter"
+                            type="submit"
+                            value="Subscribe"
+                            >
+                        <input
+                            class="btn btn-primary float-xs-right hidden-sm-up"
+                            name="submitNewsletter"
+                            type="submit"
+                            value="OK"
+                            >
+                        <div class="input-wrapper">
+                            <input
+                                name="email"
+                                type="text"
+                                value=""
+                                placeholder="Your email address"
+                                aria-labelledby="block-newsletter-label"
+                                >
+                        </div>
+                        <input type="hidden" name="action" value="0">
+                        <div class="clearfix"></div>
+                    </div>
+                    <div class="col-xs-12">
+                                                    <p>You may unsubscribe at any moment. For that purpose, please find our contact info in the legal notice.</p>
+                                                                                                    
+                                            </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+<!-- end /var/www/sintmaartenmagazine/data/www/sintmaartenmagazine.com/themes/bizkick/modules/ps_emailsubscription/views/templates/hook/ps_emailsubscription.tpl -->
+<!-- end module:ps_emailsubscription/views/templates/hook/ps_emailsubscription.tpl -->
+
+<!-- begin module:ps_socialfollow/ps_socialfollow.tpl -->
+<!-- begin /var/www/sintmaartenmagazine/data/www/sintmaartenmagazine.com/themes/bizkick/modules/ps_socialfollow/ps_socialfollow.tpl -->
+
+  <div class="block-social col-lg-4 col-md-12 col-sm-12">
+    <ul>
+              <li class="facebook"><a href="https://www.facebook.com/SintMaartenMagazine/" target="_blank">Facebook</a></li>
+              <li class="instagram"><a href="https://www.instagram.com/sintmaartenmagazine/" target="_blank">Instagram</a></li>
+              <li class="pinterest"><a href="https://www.pinterest.com/sintmaartenmagazine/" target="_blank">Pinterest</a></li>
+              <li class="vimeo"><a href="https://sintmaartenmagazine.tumblr.com/" target="_blank">Vimeo</a></li>
+          </ul>
+  </div>
+
+<!-- end /var/www/sintmaartenmagazine/data/www/sintmaartenmagazine.com/themes/bizkick/modules/ps_socialfollow/ps_socialfollow.tpl -->
+<!-- end module:ps_socialfollow/ps_socialfollow.tpl -->
+
+    
+</div>
+<div class="footer-container">
+    <div class="container">
+        <div class="row">
+            
+                
+<!-- begin module:ps_linklist/views/templates/hook/linkblock.tpl -->
+<!-- begin /var/www/sintmaartenmagazine/data/www/sintmaartenmagazine.com/themes/bizkick/modules/ps_linklist/views/templates/hook/linkblock.tpl --><div class="col-md-4 links">
+  <div class="row">
+      <div class="col-md-6 wrapper">
+      <h3 class="h3 hidden-sm-down">NAVIGATE</h3>
+            <div class="title clearfix hidden-md-up" data-target="#footer_sub_menu_57164" data-toggle="collapse">
+        <span class="h3">NAVIGATE</span>
+        <span class="float-xs-right">
+          <span class="navbar-toggler collapse-icons">
+            <i class="material-icons add">&#xE313;</i>
+            <i class="material-icons remove">&#xE316;</i>
+          </span>
+        </span>
+      </div>
+      <ul id="footer_sub_menu_57164" class="collapse">
+                  <li>
+            <a
+                id="link-cms-page-10-1"
+                class="cms-page-link"
+                href="content/10-night-life"
+                title=""
+                            >
+              NIGHT LIFE
+            </a>
+          </li>
+                  <li>
+            <a
+                id="link-cms-page-9-1"
+                class="cms-page-link"
+                href="content/9-resorts"
+                title=""
+                            >
+              RESORTS
+            </a>
+          </li>
+                  <li>
+            <a
+                id="link-cms-page-6-1"
+                class="cms-page-link"
+                href="content/6-food-drinks"
+                title=""
+                            >
+              FOOD &amp; DRINKS
+            </a>
+          </li>
+                  <li>
+            <a
+                id="link-cms-page-8-1"
+                class="cms-page-link"
+                href="content/8-estate-villas"
+                title=""
+                            >
+              ESTATE &amp; VILLAS
+            </a>
+          </li>
+                  <li>
+            <a
+                id="link-cms-page-12-1"
+                class="cms-page-link"
+                href="content/12-art"
+                title=""
+                            >
+              ART
+            </a>
+          </li>
+                  <li>
+            <a
+                id="link-cms-page-7-1"
+                class="cms-page-link"
+                href="content/7-health-beauty"
+                title=""
+                            >
+              HEALTH &amp; BEAUTY
+            </a>
+          </li>
+                  <li>
+            <a
+                id="link-cms-page-11-1"
+                class="cms-page-link"
+                href="content/11-watches-jewelry-more"
+                title=""
+                            >
+              WATCHES, JEWELRY &amp; MORE..
+            </a>
+          </li>
+              </ul>
+    </div>
+      <div class="col-md-6 wrapper">
+      <h3 class="h3 hidden-sm-down">HOTELS BOOKING</h3>
+            <div class="title clearfix hidden-md-up" data-target="#footer_sub_menu_24768" data-toggle="collapse">
+        <span class="h3">HOTELS BOOKING</span>
+        <span class="float-xs-right">
+          <span class="navbar-toggler collapse-icons">
+            <i class="material-icons add">&#xE313;</i>
+            <i class="material-icons remove">&#xE316;</i>
+          </span>
+        </span>
+      </div>
+      <ul id="footer_sub_menu_24768" class="collapse">
+                  <li>
+            <a
+                id="link-custom-page-atrium-2"
+                class="custom-page-link"
+                href="https://theatriumresort.com/"
+                title=""
+                 target="_blank"             >
+              ATRIUM
+            </a>
+          </li>
+                  <li>
+            <a
+                id="link-custom-page-belmond-cap-juluca-2"
+                class="custom-page-link"
+                href="https://www.belmond.com/hotels/caribbean/anguilla/belmond-cap-juluca/"
+                title=""
+                 target="_blank"             >
+              BELMOND CAP JULUCA
+            </a>
+          </li>
+                  <li>
+            <a
+                id="link-custom-page-belmond-la-samanna-2"
+                class="custom-page-link"
+                href="https://www.belmond.com/hotels/caribbean/st-martin/belmond-la-samanna/"
+                title=""
+                 target="_blank"             >
+              BELMOND LA SAMANNA
+            </a>
+          </li>
+                  <li>
+            <a
+                id="link-custom-page-divi-little-bay-resort-2"
+                class="custom-page-link"
+                href="https://www.diviresorts.com/divi-little-bay-beach-resort-st-maarten.htm"
+                title=""
+                 target="_blank"             >
+              DIVI LITTLE BAY RESORT
+            </a>
+          </li>
+                  <li>
+            <a
+                id="link-custom-page-grand-case-beach-club-2"
+                class="custom-page-link"
+                href="https://www.grandcasebeachclub.com/"
+                title=""
+                 target="_blank"             >
+              GRAND CASE BEACH CLUB
+            </a>
+          </li>
+                  <li>
+            <a
+                id="link-custom-page-holland-house-beach-hotel-2"
+                class="custom-page-link"
+                href="https://www.hhbh.com/"
+                title=""
+                 target="_blank"             >
+              HOLLAND HOUSE  BEACH HOTEL
+            </a>
+          </li>
+                  <li>
+            <a
+                id="link-custom-page-la-plantation-2"
+                class="custom-page-link"
+                href="https://en.la-plantation.com/"
+                title=""
+                 target="_blank"             >
+              LA PLANTATION
+            </a>
+          </li>
+                  <li>
+            <a
+                id="link-custom-page-oyster-bay-beach-resort-2"
+                class="custom-page-link"
+                href="http://www.oysterbaybeachresort.com/"
+                title=""
+                 target="_blank"             >
+              OYSTER BAY BEACH RESORT
+            </a>
+          </li>
+                  <li>
+            <a
+                id="link-custom-page-orient-beach-hotel-2"
+                class="custom-page-link"
+                href="https://orientbeachhotel.com/"
+                title=""
+                 target="_blank"             >
+              ORIENT BEACH HOTEL
+            </a>
+          </li>
+                  <li>
+            <a
+                id="link-custom-page-queens-gardens-resort-spa-2"
+                class="custom-page-link"
+                href="https://queensaba.com/"
+                title=""
+                 target="_blank"             >
+              QUEENS GARDENS RESORT &amp; SPA
+            </a>
+          </li>
+                  <li>
+            <a
+                id="link-custom-page-secrets-resort-spa-2"
+                class="custom-page-link"
+                href="http://bit.ly/2IIgCcf"
+                title=""
+                 target="_blank"             >
+              SECRETS RESORT &amp; SPA
+            </a>
+          </li>
+                  <li>
+            <a
+                id="link-custom-page-sonesta-maho-beach-resort-2"
+                class="custom-page-link"
+                href="https://www.sonesta.com/sx/maho-bay/sonesta-maho-beach-resort-casino-spa-st-maarten"
+                title=""
+                 target="_blank"             >
+              SONESTA MAHO BEACH RESORT
+            </a>
+          </li>
+              </ul>
+    </div>
+    </div>
+</div>
+<!-- end /var/www/sintmaartenmagazine/data/www/sintmaartenmagazine.com/themes/bizkick/modules/ps_linklist/views/templates/hook/linkblock.tpl -->
+<!-- end module:ps_linklist/views/templates/hook/linkblock.tpl -->
+
+<!-- begin module:ps_customeraccountlinks/ps_customeraccountlinks.tpl -->
+<!-- begin /var/www/sintmaartenmagazine/data/www/sintmaartenmagazine.com/themes/bizkick/modules/ps_customeraccountlinks/ps_customeraccountlinks.tpl -->
+<div id="block_myaccount_infos" class="col-md-2 links wrapper">
+
+  <h3 class="myaccount-title hidden-sm-down">
+    <a href="login-create_account=1#" title="ONLINE SHOPPING" rel="nofollow">ONLINE SHOPPING</a>
+  </h3>
+  <div class="title clearfix hidden-md-up" data-target="#footer_account_list" data-toggle="collapse">
+    <span class="h3">ONLINE SHOPPING</span>
+    <span class="float-xs-right">
+      <span class="navbar-toggler collapse-icons">
+        <i class="material-icons add">&#xE313;</i>
+        <i class="material-icons remove">&#xE316;</i>
+      </span>
+    </span>
+  </div>
+	<ul>
+        <li><a href="https://brandsclubhouse.com" target="_blank" rel="nofollow">BRANDS CLUB HOUSE</a></li>
+		<li><a href="https://bsbrothers.com" target="_blank" rel="nofollow">BSBROTHERS</a></li>
+         <li><a href="https://coccorante.com/" target="_blank" rel="nofollow">COCCORANTE   </a></li>
+		<li><a href="https://www.jewelrygoldfinger.com/" target="_blank" rel="nofollow">GOLDFINGER JEWELRY   </a></li>
+		 <li><a href="https://marcocarrea.com" target="_blank" rel="nofollow">MARCOCARREA   </a></li>
+		<li><a href="https://milanbussha.com" target="_blank" rel="nofollow">MILAN BUSSHA</a></li>
+		 <li><a href="https://superhomethings.com" target="_blank" rel="nofollow">SUPER HOME THINGS</a></li>
+		<li><a href="https://trendclubhouse.com" target="_blank" rel="nofollow">TREND CLUB HOUSE</a></li>
+				<li><a href="https://viziumdomains.com/" target="_blank" rel="nofollow">VIZIUM DOMAINS</a></li>
+
+    
+	</ul>
+</div>
+<!-- end /var/www/sintmaartenmagazine/data/www/sintmaartenmagazine.com/themes/bizkick/modules/ps_customeraccountlinks/ps_customeraccountlinks.tpl -->
+<!-- end module:ps_customeraccountlinks/ps_customeraccountlinks.tpl -->
+
+<!-- begin modules/ht_staticblocks/views/templates/hook/ht_staticblocks_footer.tpl -->
+<!-- Static Block module -->
+			<div id="contactinfo-section" class="contactinfo-section">
+<div class="footer-links-column">
+<div class="footer-colum-title footer-block-title">
+<h3>SPONSORSHIP</h3>
+</div>
+<div class="footer-column-content footer-block-toggle-content">
+<div class="content">
+<p class="address"><strong> <em class="fa fa-home"></em>  <span>Address: </span> </strong> <span>1900 Sunset Harbour Drive Miami Beach FL 33139</span></p>
+<p class="email"><strong> <em class="fa fa-send"></em>  <span>Online Advertising Inquiries: </span> </strong> <span> <a href="mailto:enroll@sintmaartenmagazine.com" title="contact@sinmaartenmagazine.com">enroll@sintmaartenmagazine.com</a> </span></p>
+<p class="phone"><strong> <em class="fa fa-phone"></em>  <span>Phone: </span> </strong> <span>+1 786 217 4306</span></p>
+</div>
+</div>
+</div>
+</div>
+	<!-- /Static block module -->
+<!-- end modules/ht_staticblocks/views/templates/hook/ht_staticblocks_footer.tpl -->
+
+<!-- begin modules/ht_googleanalytics/views/templates/hook/ht_googleanalytics.tpl -->
+
+<!-- end modules/ht_googleanalytics/views/templates/hook/ht_googleanalytics.tpl -->
+
+            
+        </div>
+        <div class="row">
+            
+                
+            
+        </div>
+        <div class="col-md-12 footer-bottom">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="text-sm-center">
+                        
+                            <a class="_blank" href="https://viziumgroup.com" target="_blank">
+                                © 2020 - viziumgroup™
+                            </a>
+                        
+                    </p>
+                </div>
+                <div class="cards col-md-6">
+                    <ul>
+                        <li>
+                            <img src="themes/bizkick/assets/img/americanexpress.png">
+                        </li>
+                        <li>
+                            <img src="themes/bizkick/assets/img/discover.png">
+                        </li>
+                        <li>
+                            <img src="themes/bizkick/assets/img/maestro.png">
+                        </li>
+                        <li>
+                            <img src="themes/bizkick/assets/img/master.png">
+                        </li>
+                        <li>
+                            <img src="themes/bizkick/assets/img/visa.png">
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+            
+        </footer>
+
+    </main>
+
+    
+          <script type="text/javascript" src="themes/bizkick/assets/cache/bottom-c1e55b149.js" ></script>
+
+
+    
+
+    
+        
+    
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    function getCookie(name) {
+        let value = "; " + document.cookie;
+        let parts = value.split("; " + name + "=");
+        if (parts.length == 2) return parts.pop().split(";").shift();
+    }
+
+    let userName = getCookie("user_name");
+    if (userName) {
+        let userInfoBlocks = document.querySelectorAll("#_desktop_user_info, #_mobile_user_info");
+        userInfoBlocks.forEach(block => {
+            block.innerHTML = `
+                <div class="user-info">
+                    <span class="user-name"><i class="material-icons">&#xE7FF;</i> ${userName}</span>
+                    <a href="/auth.php?mylogout=1" class="logout-link" rel="nofollow" style="margin-left: 10px; color: #ff4d4d;">
+                        <i class="material-icons">&#xE879;</i> Sign out
+                    </a>
+                </div>
+            `;
+        });
+    }
+});
+</script>
+
+</body>
+
+</html>
+
+<!-- end customer/registration.tpl -->
