@@ -252,8 +252,197 @@
                     
 <!-- begin module:ps_imageslider/views/templates/hook/slider.tpl -->
 <!-- begin /var/www/sintmaartenmagazine/data/www/sintmaartenmagazine.com/themes/bizkick/modules/ps_imageslider/views/templates/hook/slider.tpl -->
+    <style>
+      /* Homepage hero — crossfade, full-bleed, editorial caption strip */
+      #homepageCarousel {
+        margin: 0;
+        border-radius: 0;
+        overflow: hidden;
+        box-shadow: none;
+        background: #0f1419;
+      }
+      /* Bootstrap 4 crossfade — scoped (many themes omit .carousel-fade rules) */
+      #homepageCarousel.carousel-fade .carousel-item {
+        opacity: 0;
+        transition-duration: 0.16s !important;
+        transition-property: opacity;
+        transition-timing-function: ease-out;
+        transform: none;
+      }
+      #homepageCarousel.carousel-fade .carousel-item.active,
+      #homepageCarousel.carousel-fade .carousel-item-next.carousel-item-left,
+      #homepageCarousel.carousel-fade .carousel-item-prev.carousel-item-right {
+        z-index: 1;
+        opacity: 1;
+      }
+      #homepageCarousel.carousel-fade .carousel-item-next,
+      #homepageCarousel.carousel-fade .carousel-item-prev,
+      #homepageCarousel.carousel-fade .carousel-item.active {
+        transform: translateX(0);
+      }
+      #homepageCarousel.carousel-fade .active.carousel-item-left,
+      #homepageCarousel.carousel-fade .active.carousel-item-right {
+        z-index: 0;
+        opacity: 0;
+      }
+      #homepageCarousel .carousel-inner {
+        will-change: opacity;
+        -webkit-backface-visibility: hidden;
+        backface-visibility: hidden;
+      }
+      #homepageCarousel .carousel-item > a {
+        position: relative;
+        display: block;
+        overflow: hidden;
+        line-height: 0;
+      }
+      #homepageCarousel .carousel-item > a::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        pointer-events: none;
+        background: linear-gradient(
+          180deg,
+          rgba(15, 20, 28, 0.25) 0%,
+          transparent 42%,
+          rgba(15, 20, 28, 0.5) 72%,
+          rgba(15, 20, 28, 0.82) 100%
+        );
+      }
+      #homepageCarousel .home-slider-img {
+        display: block;
+        width: 100%;
+        height: clamp(380px, min(68vw, 80vh), 920px);
+        object-fit: cover;
+        object-position: center 42%;
+        -webkit-backface-visibility: hidden;
+        backface-visibility: hidden;
+        transform: translateZ(0);
+      }
+      #homepageCarousel .cover-image {
+        display: block;
+        width: 100%;
+        height: clamp(380px, min(68vw, 80vh), 920px);
+        background-size: cover;
+        background-position: center 42%;
+        background-repeat: no-repeat;
+        background-color: #0f1419;
+        -webkit-backface-visibility: hidden;
+        backface-visibility: hidden;
+        transform: translateZ(0);
+      }
+      #homepageCarousel .home-slider-caption {
+        z-index: 2;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        max-width: none;
+        margin: 0;
+        padding: 2.75rem 6% 2.25rem;
+        text-align: left;
+        background: none;
+        border: none;
+        box-shadow: none;
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+      }
+      #homepageCarousel .home-slider-caption h2 {
+        color: #fff;
+        font-family: "Open Sans", system-ui, -apple-system, sans-serif;
+        font-weight: 500;
+        font-size: clamp(1.35rem, 3.2vw, 2.1rem);
+        letter-spacing: -0.02em;
+        text-transform: none;
+        margin: 0 0 0.4rem;
+        line-height: 1.2;
+        text-shadow: 0 2px 24px rgba(0, 0, 0, 0.45);
+      }
+      #homepageCarousel .home-slider-caption p {
+        color: rgba(255, 255, 255, 0.88);
+        font-family: "Open Sans", system-ui, -apple-system, sans-serif;
+        font-size: clamp(0.95rem, 1.75vw, 1.125rem);
+        line-height: 1.55;
+        margin: 0;
+        max-width: 36em;
+        font-weight: 400;
+        text-shadow: 0 1px 16px rgba(0, 0, 0, 0.4);
+      }
+      #homepageCarousel .carousel-indicators {
+        z-index: 4;
+        bottom: auto;
+        top: 1rem;
+        left: 50%;
+        transform: translateX(-50%);
+        right: auto;
+        margin: 0;
+        width: auto;
+        padding: 0.35rem 0.5rem;
+        border-radius: 999px;
+        background: rgba(0, 0, 0, 0.28);
+      }
+      #homepageCarousel .carousel-indicators li {
+        width: 26px;
+        height: 4px;
+        margin: 0 4px;
+        border: none;
+        border-radius: 2px;
+        background-color: rgba(255, 255, 255, 0.35);
+        transition: background-color 0.3s ease, width 0.3s ease, opacity 0.3s ease;
+        opacity: 1;
+        transform: none;
+      }
+      #homepageCarousel .carousel-indicators li.active {
+        width: 34px;
+        background-color: #fff;
+        opacity: 1;
+      }
+      #homepageCarousel .carousel-control-prev,
+      #homepageCarousel .carousel-control-next {
+        z-index: 5;
+        width: 48px;
+        height: 48px;
+        top: 50%;
+        bottom: auto;
+        transform: translateY(-50%);
+        opacity: 0.88;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.94);
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+        transition: opacity 0.2s ease, transform 0.2s ease, background 0.2s ease;
+      }
+      #homepageCarousel .carousel-control-prev {
+        left: 14px;
+      }
+      #homepageCarousel .carousel-control-next {
+        right: 14px;
+      }
+      #homepageCarousel .carousel-control-prev:hover,
+      #homepageCarousel .carousel-control-next:hover {
+        opacity: 1;
+        background: #fff;
+        transform: translateY(-50%) scale(1.04);
+      }
+      #homepageCarousel .carousel-control-prev-icon,
+      #homepageCarousel .carousel-control-next-icon {
+        width: 1.1rem !important;
+        height: 1.1rem !important;
+        background-size: 100% 100% !important;
+        filter: brightness(0.25);
+      }
+      @media (max-width: 575px) {
+        #homepageCarousel .carousel-control-prev,
+        #homepageCarousel .carousel-control-next {
+          width: 40px;
+          height: 40px;
+        }
+        #homepageCarousel .home-slider-caption {
+          padding: 2rem 5% 1.5rem;
+        }
+      }
+    </style>
     <div class="image-slider-block">
-        <div id="homepageCarousel" class="carousel slide" data-ride="carousel" data-interval="5000" data-wrap="true" data-pause="hover">
+        <div id="homepageCarousel" class="carousel slide carousel-fade" data-ride="carousel" data-interval="2000" data-wrap="true" data-pause="hover">
             <ol class="carousel-indicators">
                 <li data-target="#homepageCarousel" data-slide-to="0" class="active"></li>
                 <li data-target="#homepageCarousel" data-slide-to="1"></li>
@@ -265,65 +454,65 @@
             <div class="carousel-inner">
                 <div class="carousel-item active">
                     <a href="content/9-resorts" target="_blank">
-                        <img class="d-block w-100" src="/img/cms/ki.jpg" alt="Sint Maarten Magazine" style="width: 100%; max-height: 600px; object-fit: cover;">
-                        <div class="carousel-caption" style="background: rgba(0,0,0,0.6); padding: 20px; border-radius: 8px; bottom: 40px;">
-                            <h2 style="color: #fff; font-weight: 700; text-transform: uppercase; margin-bottom: 5px; font-family: 'Open Sans', sans-serif; font-size: 28px;">Sint Maarten Magazine</h2>
-                            <p style="color: #eee; font-size: 16px; margin: 0; font-family: 'Open Sans', sans-serif;">Discover the ultimate friendly island luxury resort guide</p>
+                        <img class="d-block w-100 home-slider-img" src="/img/cms/homep1.jpg" alt="Sint Maarten Magazine" fetchpriority="high" decoding="sync">
+                        <div class="carousel-caption home-slider-caption">
+                            <h2>Sint Maarten Magazine</h2>
+                            <p>Discover the ultimate friendly island luxury resort guide</p>
                         </div>
                     </a>
                 </div>
                 <div class="carousel-item">
                     <a href="https://www.belmond.com/hotels/caribbean/st-martin/belmond-la-samanna/" target="_blank">
-                        <img class="d-block w-100" src="/img/cms/kjm.jpg" alt="Belmond La Samanna" style="width: 100%; max-height: 600px; object-fit: cover;">
-                        <div class="carousel-caption" style="background: rgba(0,0,0,0.6); padding: 20px; border-radius: 8px; bottom: 40px;">
-                            <h2 style="color: #fff; font-weight: 700; text-transform: uppercase; margin-bottom: 5px; font-family: 'Open Sans', sans-serif; font-size: 28px;">Belmond La Samanna</h2>
-                            <p style="color: #eee; font-size: 16px; margin: 0; font-family: 'Open Sans', sans-serif;">Perched beside a spectacular private beach in the French West Indies</p>
+                        <img class="d-block w-100 home-slider-img" src="/img/cms/kjm.jpg" alt="Belmond La Samanna" decoding="async">
+                        <div class="carousel-caption home-slider-caption">
+                            <h2>Belmond La Samanna</h2>
+                            <p>Perched beside a spectacular private beach in the French West Indies</p>
                         </div>
                     </a>
                 </div>
                 <div class="carousel-item">
                     <a href="https://playmaho.com/" target="_blank">
-                        <img class="d-block w-100" src="/img/cms/e2.jpg" alt="Casino Royale" style="width: 100%; max-height: 600px; object-fit: cover;">
-                        <div class="carousel-caption" style="background: rgba(0,0,0,0.6); padding: 20px; border-radius: 8px; bottom: 40px;">
-                            <h2 style="color: #fff; font-weight: 700; text-transform: uppercase; margin-bottom: 5px; font-family: 'Open Sans', sans-serif; font-size: 28px;">Casino Royale</h2>
-                            <p style="color: #eee; font-size: 16px; margin: 0; font-family: 'Open Sans', sans-serif;">St. Maarten's largest and most exciting gaming experience</p>
+                        <img class="d-block w-100 home-slider-img" src="/img/cms/casino_Sin.jpg" alt="Casino Royale" decoding="async">
+                        <div class="carousel-caption home-slider-caption">
+                            <h2>Casino Royale</h2>
+                            <p>St. Maarten's largest and most exciting gaming experience</p>
                         </div>
                     </a>
                 </div>
                 <div class="carousel-item">
                     <a href="https://ocean-82.tumblr.com/" target="_blank">
-                        <img class="d-block w-100" src="https://shoppingmagazine.tn/img/cms/lm4.jpg" alt="Ocean82" style="width: 100%; max-height: 600px; object-fit: cover;">
-                        <div class="carousel-caption" style="background: rgba(0,0,0,0.6); padding: 20px; border-radius: 8px; bottom: 40px;">
-                            <h2 style="color: #fff; font-weight: 700; text-transform: uppercase; margin-bottom: 5px; font-family: 'Open Sans', sans-serif; font-size: 28px;">Ocean82</h2>
-                            <p style="color: #eee; font-size: 16px; margin: 0; font-family: 'Open Sans', sans-serif;">French cuisine overlooking the stunning bay of Grand Case</p>
+                        <div class="cover-image" style="background-image: url('https://64.media.tumblr.com/6c98e86686cd153fa77e4d21abc0a1e1/9a77828f78f48d98-16/s2048x3072_c0,16480,100000,83520/671a0fb8cda0c048763d690550ded24187450578.jpg');" role="img" aria-label="Ocean82"></div>
+                        <div class="carousel-caption home-slider-caption">
+                            <h2>Ocean82</h2>
+                            <p>French cuisine overlooking the stunning bay of Grand Case</p>
                         </div>
                     </a>
                 </div>
                 <div class="carousel-item">
                     <a href="https://www.diamondsinternational.com" target="_blank">
-                        <img class="d-block w-100" src="/img/cms/Safi%20Kilima%20Tanzanite.jpg" alt="Diamonds International" style="width: 100%; max-height: 600px; object-fit: cover;">
-                        <div class="carousel-caption" style="background: rgba(0,0,0,0.6); padding: 20px; border-radius: 8px; bottom: 40px;">
-                            <h2 style="color: #fff; font-weight: 700; text-transform: uppercase; margin-bottom: 5px; font-family: 'Open Sans', sans-serif; font-size: 28px;">Diamonds International</h2>
-                            <p style="color: #eee; font-size: 16px; margin: 0; font-family: 'Open Sans', sans-serif;">World-class fine tanzanite, diamonds, and luxury duty-free shopping</p>
+                        <img class="d-block w-100 home-slider-img" src="/img/cms/Safi%20Kilima%20Tanzanite.jpg" alt="Diamonds International" decoding="async">
+                        <div class="carousel-caption home-slider-caption">
+                            <h2>Diamonds International</h2>
+                            <p>World-class fine tanzanite, diamonds, and luxury duty-free shopping</p>
                         </div>
                     </a>
                 </div>
                 <div class="carousel-item">
                     <a href="https://roland-richardson.tumblr.com/" target="_blank">
-                        <img class="d-block w-100" src="/img/cms/ROLAND%20RICHARDSONg.jpg" alt="Roland Richardson Gallery" style="width: 100%; max-height: 600px; object-fit: cover;">
-                        <div class="carousel-caption" style="background: rgba(0,0,0,0.6); padding: 20px; border-radius: 8px; bottom: 40px;">
-                            <h2 style="color: #fff; font-weight: 700; text-transform: uppercase; margin-bottom: 5px; font-family: 'Open Sans', sans-serif; font-size: 28px;">Roland Richardson Gallery</h2>
-                            <p style="color: #eee; font-size: 16px; margin: 0; font-family: 'Open Sans', sans-serif;">Impressionist masterpieces of St. Martin by Sir Roland Richardson</p>
+                        <img class="d-block w-100 home-slider-img" src="/img/cms/ROLAND%20RICHARDSONg.jpg" alt="Roland Richardson Gallery" decoding="async">
+                        <div class="carousel-caption home-slider-caption">
+                            <h2>Roland Richardson Gallery</h2>
+                            <p>Impressionist masterpieces of St. Martin by Sir Roland Richardson</p>
                         </div>
                     </a>
                 </div>
             </div>
-            <a class="carousel-control-prev" href="#homepageCarousel" role="button" data-slide="prev" style="width: 5%; z-index: 10;">
-                <span class="carousel-control-prev-icon" aria-hidden="true" style="width: 30px; height: 30px; background-size: 100%, 100%;"></span>
+            <a class="carousel-control-prev" href="#homepageCarousel" role="button" data-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                 <span class="sr-only">Previous</span>
             </a>
-            <a class="carousel-control-next" href="#homepageCarousel" role="button" data-slide="next" style="width: 5%; z-index: 10;">
-                <span class="carousel-control-next-icon" aria-hidden="true" style="width: 30px; height: 30px; background-size: 100%, 100%;"></span>
+            <a class="carousel-control-next" href="#homepageCarousel" role="button" data-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
                 <span class="sr-only">Next</span>
             </a>
         </div>

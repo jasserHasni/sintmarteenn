@@ -335,6 +335,11 @@ promotion-block
     display: block;
     width: 100%;
 }
+.promotion-block .promotion-wrapper .row::after {
+    content: "";
+    display: table;
+    clear: both;
+}
 /*******
 products
 *******/
@@ -1985,6 +1990,9 @@ product-page
         width: 100%;
         margin-bottom: 12px;
     }
+    .promotion-block .promotion-wrapper .promotion-inner[aria-hidden="true"] {
+        display: none;
+    }
     .blogpost-block .blog-block .blog-inner .blog-image {
         width: 100%;
         padding-right: 0;
@@ -1995,5 +2003,109 @@ product-page
     }
     .blogpost-block .blog-block .blog-inner .blog-content {
         width: 100%;
+    }
+}
+
+/* ------------------------------------------------------------------
+   Light site-wide motion (hover + transitions — keep subtle)
+   ------------------------------------------------------------------ */
+
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    a {
+        transition: color 0.2s ease, opacity 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn,
+    button {
+        transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease,
+            box-shadow 0.22s ease, transform 0.22s ease;
+    }
+
+    .btn-primary:hover,
+    .btn-primary:focus {
+        transform: translateY(-1px);
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+    }
+
+    .btn-primary:active {
+        transform: translateY(0);
+        box-shadow: none;
+    }
+
+    .promotion-block .promotion-wrapper .promotion-inner {
+        transition: transform 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .promotion-block .promotion-wrapper .promotion-inner:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+    }
+
+    .promotion-block .promotion-wrapper .promotion-inner a img,
+    .promotion-block .promotion-wrapper .promotion-inner .cover-image {
+        transition: transform 0.35s ease;
+    }
+
+    .promotion-block .promotion-wrapper .promotion-inner:hover a img,
+    .promotion-block .promotion-wrapper .promotion-inner:hover .cover-image {
+        transform: scale(1.02);
+    }
+
+    .product-miniature .thumbnail-container img {
+        transition: transform 0.35s ease;
+    }
+
+    .product-miniature:hover .thumbnail-container img {
+        transform: scale(1.03);
+    }
+
+    .blogpost-block .blog-block .blog-inner .blog-image img {
+        transition: transform 0.35s ease;
+    }
+
+    .blogpost-block .blog-block .blog-inner:hover .blog-image img {
+        transform: scale(1.02);
+    }
+
+    #footer a:hover,
+    .footer-container a:hover {
+        opacity: 0.88;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    a,
+    .btn,
+    button,
+    .promotion-block .promotion-wrapper .promotion-inner,
+    .promotion-block .promotion-wrapper .promotion-inner a img,
+    .promotion-block .promotion-wrapper .promotion-inner .cover-image,
+    .product-miniature .thumbnail-container img,
+    .blogpost-block .blog-block .blog-inner .blog-image img {
+        transition: none !important;
+    }
+
+    .promotion-block .promotion-wrapper .promotion-inner:hover,
+    .promotion-block .promotion-wrapper .promotion-inner:hover a img,
+    .promotion-block .promotion-wrapper .promotion-inner:hover .cover-image,
+    .product-miniature:hover .thumbnail-container img,
+    .blogpost-block .blog-block .blog-inner:hover .blog-image img {
+        transform: none !important;
+        box-shadow: none !important;
+    }
+
+    .btn-primary:hover,
+    .btn-primary:focus,
+    .btn-primary:active {
+        transform: none !important;
+        box-shadow: none !important;
     }
 }
